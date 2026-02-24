@@ -1,0 +1,21 @@
+{
+  "name": "payspawn-agent",
+  "version": "1.0.0",
+  "description": "On-chain spending limits for AI agents. Daily cap and per-tx limits enforced by smart contract on Base. Works with any agent wallet. Prevents prompt injection drains.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx watch index.ts"
+  },
+  "dependencies": {
+    "@openagentmarket/nodejs": "^1.0.0",
+    "@payspawn/sdk": "^5.3.2",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
